@@ -1,0 +1,12 @@
+Que es clase?
+Es un modelo donde se redactan las caracteristicas comunes de un grupo de objeto
+En el ejemplo de un carro la clase seria el chasis y 4 llantas
+
+Que es instancia de clase?
+Es un ejemplar de una clase, una instancia. (Es como algo que deriva de una clase)
+Siguiendo el mismo ejemplo es como tener dos carros. Son diferentes pero los dos tienen un chasis y 4 llantas
+
+Que es modularizacion?
+
+Que es la encapsulacion?
+Como en el ejemplo de un modular. Que el modulo del cd no tiene nada que ver ni sabe nada de los demas modulos. Todas las clases estan conectadas pero no pueden saber de una clase desde otra estan encapsuladas
